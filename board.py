@@ -4,7 +4,7 @@ import pygame
 def draw_board(screen): 
     board_length = 8 #define the board max needs to be 8 x 8 
 
-    Color1 = (0,0,0) #Define the colors: black
+    Color1 = (154,130,108) #Define the colors: black
     Color2 = (255,255,255) #Define the colors: white 
 
     Screen_Width = 800 #layout for the screen width
