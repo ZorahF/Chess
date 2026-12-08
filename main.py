@@ -51,13 +51,14 @@ def clicked_pieces(event, pieces):
                     clicked_row = pos[0] // 100
                     clicked_col = pos[1] // 100
                     if clicked_row == piece.row and clicked_col == piece.column:
-                        save = piece
+                        save = piece 
                         selected_piece(event, save)
                     else:
                         save = None 
-                        return save 
+                      
 
 def selected_piece(event, save): 
+     print(save)
      return 
                    
 
